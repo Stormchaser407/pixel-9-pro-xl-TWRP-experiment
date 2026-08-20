@@ -1,3 +1,15 @@
+# Archive notice — 2026-08-19
+
+**Lifecycle:** `reference`  
+**Disposition:** archive-ready historical experiment  
+**Reason:** this Pixel 9 Pro XL TWRP/rooting experiment is not part of the current Endgame-managed Pixel baseline.  
+**Current mobile authority:** `Stormchaser407/endgame-pixel`.  
+**Preservation:** the experimental notes and Git history remain intact below; nothing is deleted by this notice.
+
+This repository is frozen as historical research and may be placed under GitHub's repository archive flag. It must not be interpreted as current device doctrine or as authorization to modify the current Pixel baseline.
+
+---
+
 # pixel-9-pro-xl-TWRP-experiment
 Attempts to create a working TWRP for my pixel 9 pro xl
 Pixel 9 Pro XL Hybrid TWRP (Komodo Recovery)
@@ -87,7 +99,4 @@ Contributing
 2. 	Extract updated blobs from new factory images
 3. 	Submit PRs with patched , , or build scripts
 4. 	Tag issues for new device-tree or driver integration needs
-
 5. 	
-    
-  
